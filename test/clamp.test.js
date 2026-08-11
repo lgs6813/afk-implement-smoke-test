@@ -10,3 +10,7 @@ test("returns the value when it is within the bounds", () => {
 test("returns the minimum when the value is below the lower bound", () => {
   assert.equal(clamp(-2, 0, 10), 0);
 });
+
+test("returns the maximum when the value exceeds the upper bound", () => {
+  assert.equal(clamp(12, 0, 10), 10);
+});
