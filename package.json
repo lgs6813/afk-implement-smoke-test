@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node --check src/clamp.js && node --check test/clamp.test.js",
+    "check": "node --check src/clamp.js && node --check src/is-even.js && node --check test/clamp.test.js && node --check test/is-even.test.js",
     "test": "node --test"
   }
 }
