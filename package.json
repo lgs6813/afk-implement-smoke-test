@@ -1,0 +1,10 @@
+{
+  "name": "afk-implement-smoke-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/clamp.js && node --check test/clamp.test.js",
+    "test": "node --test"
+  }
+}
