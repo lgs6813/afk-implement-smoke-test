@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node --check src/clamp.js && node --check test/clamp.test.js",
+    "check": "node --check src/clamp.js && node --check src/absolute-difference.js && node --check test/clamp.test.js && node --check test/absolute-difference.test.js",
     "test": "node --test"
   }
 }
